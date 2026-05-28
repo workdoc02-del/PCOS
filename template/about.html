@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | PCOS Detector</title>
+  <link href="https://fonts.googleapis.com/css?family=PT+Sans+Narrow:400,700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: #fff;
+      font-family: 'PT Sans Narrow', sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .heads {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #e42f06;
+      padding: 15px 30px;
+      flex-wrap: wrap;
+    }
+
+    .logo h3 {
+      font-size: 22px;
+      color: #fff;
+      margin: 0;
+    }
+
+    .other {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .x a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .x a:hover {
+      color: #ffe066;
+    }
+
+    .main {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .pic {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .pic img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 2px solid #e42f06;
+      padding: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .write h2 {
+      font-size: 28px;
+      color: #e6320c;
+      text-align: center;
+      margin: 30px 0 10px;
+    }
+
+    .write h2 .name {
+      color: #c3ff01;
+    }
+
+    .write h1 {
+      font-size: 20px;
+      color: #2860a6;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .write h3 {
+      font-size: 20px;
+      margin-top: 30px;
+      color: #111;
+    }
+
+    .write p {
+      font-size: 16px;
+      margin: 10px 0;
+      color: #444;
+    }
+
+    .foot {
+      text-align: center;
+      margin-top: 50px;
+      padding: 20px;
+      background: #ffeaea;
+      color: #db0f0f;
+      font-weight: bold;
+      border-top: 2px solid #ff4d4d;
+    }
+
+    @media (max-width: 768px) {
+      .heads {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .other {
+        justify-content: flex-start;
+        margin-top: 10px;
+      }
+
+      .write h2, .write h1 {
+        font-size: 22px;
+      }
+
+      .write p {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="heads">
+    <div class="logo">
+      <a href="/" style="text-decoration: none;">
+        <h3>PCOS DETECTOR</h3>
+      </a>
+    </div>
+    <div class="other">
+      <div class="x"><a href="/about">About</a></div>
+      <div class="x"><a href="/choose">Test</a></div>
+      <div class="x"><a href="/remedy">Remedy</a></div>
+      <div class="x"><a href="/pcos">Scan Test</a></div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="pic">
+      <img src="{{ url_for('static', filename = '4.jpg') }}" alt="PCOS Awareness Image">
+    </div>
+
+    <div class="write">
+      <h2><span class="name">IT'S SEPTEMBER</span><br>PCOS AWARENESS MONTH</h2>
+      <h1>PCOS DETECTOR helps you diagnose PCOS.<br>
+        50% of women suffering from PCOS go undiagnosed — an alarming health issue which, if untreated, can lead to serious complications including cancer.
+      </h1>
+
+      <h3>What is Polycystic Ovarian Syndrome (PCOS)?</h3>
+      <p>
+        Polycystic Ovary Syndrome (PCOS) is a hormonal disorder affecting around 10 million people worldwide. Though its exact cause remains unknown, it’s believed to stem from both genetic and environmental factors. PCOS is one of the leading causes of female infertility and can have wide-ranging physical and emotional effects.
+      </p>
+
+      <h3>PCOS Symptoms</h3>
+      <p>
+        Symptoms can appear soon after puberty or later in early adulthood. Due to the variability and subtlety of symptoms, PCOS often goes undiagnosed for years.
+        Typical signs include:
+      </p>
+      <ul>
+        <li>Irregular or missed periods</li>
+        <li>Weight gain</li>
+        <li>Fatigue</li>
+        <li>Unwanted hair growth</li>
+        <li>Thinning hair on the scalp</li>
+        <li>Infertility</li>
+        <li>Acne</li>
+        <li>Mood swings</li>
+        <li>Pelvic pain</li>
+        <li>Headaches</li>
+        <li>Sleep problems</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="foot">
+    <p></p>
+  </div>
+
+</body>
+</html>

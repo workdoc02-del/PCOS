@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PCOS Remedies</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8f9fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .heads {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #6b4fbb;
+      color: #fff;
+    }
+
+    .logo h3 {
+      font-size: 24px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .other {
+      display: flex;
+      gap: 20px;
+    }
+
+    .other a {
+      text-decoration: none;
+      color: #f1f1f1;
+      font-weight: 500;
+    }
+
+    .main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    .pic img {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+    .write h2 {
+      font-size: 28px;
+      font-weight: 600;
+      color: #6b4fbb;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    span.name {
+      color: #ca698e;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin-bottom: 15px;
+      color: #444;
+      text-align: center;
+    }
+
+    .cover {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .box {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      padding: 25px;
+      max-width: 400px;
+      flex: 1 1 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .box:hover {
+      transform: translateY(-5px);
+    }
+
+    .box hr {
+      margin: 10px 0;
+      border: 0;
+      height: 2px;
+      background-color: #e0e0e0;
+    }
+
+    .foot {
+      text-align: center;
+      padding: 30px 10px;
+      color: #6b4fbb;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .heads {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+
+      .other {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .write h2 {
+        font-size: 22px;
+      }
+
+      .box {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="heads">
+    <div class="logo">
+      <h3>PCOS DETECTOR</h3>
+    </div>
+    <div class="other">
+      <a href="/about">About</a>
+      <a href="/choose">Test</a>
+      <a href="/remedy">Remedy</a>
+      <a href="/pcos">Scan Test</a>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="pic" align="center">
+      <img src="{{ url_for('static', filename='9.jpg') }}" alt="Remedy Visual">
+    </div>
+
+    <div class="write">
+      <h2><span class="name">DON'T WORRY</span><br>TREAT PCOS NATURALLY</h2>
+    </div>
+
+    <h3>If you haven't visited a doctor yet, do so immediately. These remedies help regularize periods naturally.</h3>
+
+    <!-- Remedies Group 1 -->
+    <div class="cover">
+      <div class="box">
+        <strong>Diet changes</strong>
+        <hr>
+        Eat right to regulate hormones and cycles. Avoid processed food and eat whole grains, vegetables, and healthy fats.
+      </div>
+      <div class="box">
+        <strong>Healthy breakfast</strong>
+        <hr>
+        Start your day with protein and fiber-rich foods. Avoid processed carbs and sugary items.
+      </div>
+    </div>
+
+    <!-- Remedies Group 2 -->
+    <div class="cover">
+      <div class="box">
+        <strong>Whole foods</strong>
+        <hr>
+        Choose unprocessed foods. Fruits, legumes, and whole grains help balance insulin and hormones.
+      </div>
+      <div class="box">
+        <strong>Soy (with caution)</strong>
+        <hr>
+        Soy mimics estrogen. Avoid it if you have a history of hormone-sensitive conditions.
+      </div>
+    </div>
+
+    <!-- Continue other remedies -->
+    <div class="cover">
+      <div class="box">
+        <strong>Anti-inflammatory foods</strong>
+        <hr>
+        Include tomatoes, olive oil, leafy greens, and fish to reduce inflammation.
+      </div>
+      <div class="box">
+        <strong>Balanced nutrients</strong>
+        <hr>
+        Eat enough protein and magnesium-rich foods like spinach and nuts to stabilize energy and insulin.
+      </div>
+    </div>
+
+    <div class="pic" align="center">
+      <img src="{{ url_for('static', filename='11.jpg') }}" alt="Healthy Diet">
+    </div>
+
+    <div class="cover">
+      <div class="box">
+        <strong>Fiber intake</strong>
+        <hr>
+        Improves digestion. Eat lentils, beans, broccoli, and avocados.
+      </div>
+      <div class="box">
+        <strong>Iron-rich foods</strong>
+        <hr>
+        Heavy periods may cause anemia. Eat spinach, broccoli, and eggs.
+      </div>
+    </div>
+
+    <div class="cover">
+      <div class="box">
+        <strong>Avoid caffeine</strong>
+        <hr>
+        Reduces insulin resistance. Opt for green or herbal tea instead of coffee.
+      </div>
+      <div class="box">
+        <strong>Turmeric</strong>
+        <hr>
+        Curcumin in turmeric reduces insulin resistance and inflammation.
+      </div>
+    </div>
+
+    <div class="cover">
+      <div class="box">
+        <strong>Zinc</strong>
+        <hr>
+        Improves fertility and reduces unwanted hair. Include nuts, seafood, and beans.
+      </div>
+      <div class="box">
+        <strong>Evening primrose oil</strong>
+        <hr>
+        Eases menstrual pain and balances cholesterol and stress.
+      </div>
+    </div>
+
+    <div class="cover">
+      <div class="box">
+        <strong>Tulsi (Holy Basil)</strong>
+        <hr>
+        Helps regulate blood sugar and supports weight loss naturally.
+      </div>
+      <div class="box">
+        <strong>Avoid endocrine disruptors</strong>
+        <hr>
+        Stay away from plastics and chemicals that mimic hormones.
+      </div>
+    </div>
+
+    <div class="pic" align="center">
+      <img src="{{ url_for('static', filename='10.jpg') }}" alt="Lifestyle Remedies">
+    </div>
+
+    <div class="cover">
+      <div class="box">
+        <strong>Try Acupuncture</strong>
+        <hr>
+        Can help regulate hormones and cycles with regular sessions.
+      </div>
+      <div class="box">
+        <strong>Exercise wisely</strong>
+        <hr>
+        Regular light workouts like yoga, swimming or walking help — avoid overtraining.
+      </div>
+    </div>
+
+    <div class="cover">
+      <div class="box">
+        <strong>Reduce stress</strong>
+        <hr>
+        Sleep well, avoid caffeine, practice mindfulness and take breaks.
+      </div>
+      <div class="box">
+        <strong>Take precautions</strong>
+        <hr>
+        Everyone reacts differently. Always consult a doctor before trying new remedies or supplements.
+      </div>
+    </div>
+
+    <div class="cover">
+      <div class="box">
+        <strong>Be observant</strong>
+        <hr>
+        Avoid using harmful products. Choose natural alternatives whenever possible.
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <p>by VKIT</p>
+  </div>
+
+</body>
+</html>
